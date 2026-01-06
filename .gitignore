@@ -1,0 +1,39 @@
+# =====================
+# Angular Client
+# =====================
+
+# Node modules
+node_modules/
+
+# Build output
+dist/
+out-tsc/
+
+
+# IDE / Editor
+.vscode/
+.idea/
+*.log
+
+# =====================
+# .NET Server
+# =====================
+
+# Build outputs
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.vs
+*.vscode/
+
+# Configuration / secrets
+appsettings.Development.json
+
+# =====================
+# General OS files
+# =====================
+.DS_Store
+Thumbs.db
