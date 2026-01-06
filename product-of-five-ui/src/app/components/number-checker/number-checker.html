@@ -1,0 +1,15 @@
+<div class="number-checker">
+  <h2>Number Checker</h2>
+  <p>Enter a number between 0 and 10000 to check if it is a product of 5:</p>
+
+  <input [(ngModel)]="input" placeholder="Enter a number" />
+  <button (click)="checkNumber()" [disabled]="countdown !== null">Check</button>
+
+  <div *ngIf="result !== null" class="result">
+    Result: {{ result ? 'Yes, it is a product of 5!' : 'No, it is not a product of 5.' }}
+  </div>
+
+  <div *ngIf="countdown !== null" class="countdown">
+    Rate limit exceeded. Try again in {{ countdown }} seconds.
+  </div>
+</div>
